@@ -1,6 +1,6 @@
 # Hi, I'm ArthTechX 👋
 
-I'm a software engineer who builds reliable, scalable products and loves turning ideas into practical solutions. I focus on clean code, developer experience, and shipping value quickly.
+I'm a Machine Learning software engineer who builds reliable, scalable products and loves turning ideas into practical solutions. I focus on clean code, developer experience, and shipping value quickly.
 
 - 🔭 I’m currently building: [project-name](https://github.com/ArthTechX/project-name) — short one-line description
 - 🌱 I’m learning: advanced distributed systems, ML infra, and developer tooling
